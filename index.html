@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask4Bus: an idea for on-demand buses</title>
+<meta name="claude:search" content="Website for Ask4Bus, a student idea, not yet built, for on-demand buses that change their route when someone asks. Explains the reasons with interviews in Torre Baró, Barcelona, and official data, illustrates the idea on a night map and presents eight redesigned project documents in English. Dusk photographs, navy and peach.">
+<meta name="description" content="Ask4Bus is a student idea: on-demand buses that could change their route when you ask. It explains the proposal and the reasons for it, with interviews in Torre Baró and official data.">
+<meta name="author" content="César Aparicio Crespo">
+<meta name="theme-color" content="#0E1A2E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ask4Bus: an idea for on-demand buses">
+<meta property="og:description" content="What if the bus could change its route when you ask? A proposal based on interviews in Torre Baró and official data.">
+<meta property="og:image" content="images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="header">
+  <a class="brand" href="#top" translate="no">Ask4Bus</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#reasons">Reasons</a>
+    <a href="#interviews">Interviews</a>
+    <a href="#idea">The idea</a>
+    <a href="#tests">Tests</a>
+    <a href="#work">Documents</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <picture>
+    <source media="(max-width: 800px)" srcset="images/hero-s.webp" width="900" height="900">
+    <img src="images/hero.webp" width="1920" height="1280" fetchpriority="high" alt="A red and white elMeuBus minibus on a hillside street at dusk, with a wooded hill and the city behind it.">
+  </picture>
+  <div class="hero-text">
+    <h1>What if the bus changed its route when you ask?</h1>
+    <p>Ask4Bus is an idea for <span class="nb">on-demand</span> buses. It has not been built. This site explains what I propose and why, starting from Torre Baró, on the steep edge of Barcelona.</p>
+    <div class="actions">
+      <a class="btn" href="#reasons">Read the reasons</a>
+      <a class="btn quiet" href="#work">See the documents</a>
+    </div>
+  </div>
+</section>
+
+<section class="scene castle" id="reasons">
+  <picture>
+    <source media="(max-width: 800px)" srcset="images/castle-s.webp" width="860" height="1075">
+    <img src="images/castle.webp" width="1920" height="1282" loading="lazy" alt="The castle-like Torre del Baró tower on its wooded hill, between tall electricity pylons, with Barcelona spread out below.">
+  </picture>
+  <h2>Torre Baró got a bus you could call. People told me they would rather walk.</h2>
+  <p class="credit">Photo: <a href="#credits">joan ggk</a></p>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="pair">
+      <p class="big">The city’s own mobility plan said that the upper and lower parts of Torre Baró were poorly connected, and that an <span class="nb">on-demand</span> bus was there to solve it.</p>
+      <div>
+        <p>The plan, from 2019, listed Torre Baró among the neighbourhoods that depended most on private vehicles. In the upper part there was no stop within 250 metres with more than 60 services a day.</p>
+        <p>So the problem is real, and the city has already tried an answer. Ask4Bus asks how that answer could work better.</p>
+        <p class="src">Source: <a href="https://ajuntament.barcelona.cat/noubarris/sites/default/files/documentacio/pla_mobilitat_nou_barris_0.pdf">Nou Barris District Mobility Plan</a>, Ajuntament de Barcelona, 2019 (in Catalan).</p>
+      </div>
+    </div>
+
+    <figure class="facts" aria-labelledby="facts-t">
+      <figcaption id="facts-t">Lower incomes, and still more cars than the city average</figcaption>
+      <table>
+        <thead><tr><th scope="col">Official figures</th><th scope="col"><span class="k live"></span>Torre Baró</th><th scope="col"><span class="k closed"></span>Barcelona</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Income per person<small>City average = 100, 2023</small></th><td class="l"><i style="--w:57%"></i>57</td><td class="c"><i style="--w:100%"></i>100</td></tr>
+          <tr><th scope="row">Cars per 1,000 residents<small>2018</small></th><td class="l"><i style="--w:100%"></i>291</td><td class="c"><i style="--w:92%"></i>268</td></tr>
+          <tr><th scope="row">Residents per km²<small>January 2019</small></th><td class="l"><i style="--w:10.3%"></i>1,653</td><td class="c"><i style="--w:100%"></i>15,987</td></tr>
+          <tr><th scope="row">Under 16<small>January 2026</small></th><td class="l"><i style="--w:100%"></i>16.3%</td><td class="c"><i style="--w:71.8%"></i>11.7%</td></tr>
+          <tr><th scope="row">65 or older<small>January 2026</small></th><td class="l"><i style="--w:67.8%"></i>14.3%</td><td class="c"><i style="--w:100%"></i>21.1%</td></tr>
+        </tbody>
+      </table>
+      <p class="src">Few people spread over steep land are harder to serve with a regular bus. Bars compare the two values in each row. Source: Ajuntament de Barcelona, <a href="https://portaldades.ajuntament.barcelona.cat/ca/estad%C3%ADstiques/issbupxmdy">income</a>, <a href="https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/117243/1/barri54.pdf">cars and density</a>, <a href="https://portaldades.ajuntament.barcelona.cat/en/statistics/wexgu8j0wh">age</a>.</p>
+    </figure>
+
+    <figure class="lamps" aria-labelledby="lamps-t">
+      <figcaption id="lamps-t">How long was the wait in 2025? Each light is one minute.</figcaption>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <dl>
+        <div class="a"><dt>Booked well ahead, says the operator</dt><dd>3 min</dd></div>
+        <div class="b"><dt>Average, says the operator</dt><dd>17 min</dd></div>
+        <div class="c"><dt>Longest waits, say residents</dt><dd>Over 105 min</dd></div>
+      </dl>
+      <p class="src">The operator, TMB, disputes the residents’ figure. Source: <a href="https://www.3cat.cat/3catinfo/torre-baro-encara-amb-problemes-de-transport-public-47-anys-despres-del-segrest-del-47/noticia/3352550/">3CatInfo, May 2025</a>.</p>
+    </figure>
+
+    <h3 class="sr">How Torre Baró got here</h3>
+    <ol class="time">
+      <li><b>1950s and 60s</b>Families from Andalusia, Murcia and Extremadura settle on steep land that is hard to reach.</li>
+      <li><b>January 2019</b>The <span class="nb">on-demand</span> bus starts as a pilot. After three months it carries <a href="https://noticies.tmb.cat/innovacio/bus-demanda-de-torre-baro-es-consolida-frega-150-usuaris-dies-feiners">148 people per weekday</a>, who rate it 4.7 out of 5.</li>
+      <li><b>September 2022</b>It also replaces regular line 180 in the south of the neighbourhood.</li>
+      <li><b>2024</b>I interview residents for this project. They like the idea of the service, but not the wait.</li>
+      <li><b>July 2025</b>After weeks of protests over delays, app errors and poor signal, <a href="https://beteve.cat/mobilitat/torre-baro-sud-recupera-bus-180/">the south gets its regular bus back</a>, every 35 minutes. The north keeps the <span class="nb">on-demand</span> bus.</li>
+    </ol>
+    <p class="big lesson">That is the standard this idea has to meet: as flexible as a call, and as dependable as a timetable.</p>
+  </div>
+</section>
+
+<section class="scene voices" id="interviews">
+  <picture>
+    <source media="(max-width: 800px)" srcset="images/neighbourhood-s.webp" width="860" height="1075">
+    <img src="images/neighbourhood.webp" width="1920" height="1443" loading="lazy" alt="Low houses of Torre Baró on a slope among pine trees, an old aqueduct below them and the tower blocks of Ciutat Meridiana behind.">
+  </picture>
+  <div class="over">
+    <blockquote>
+      <p>“The other day I saw the <span class="nb">on-demand</span> bus coming up towards my house. I hadn’t booked it, so I couldn’t get on.”</p>
+    </blockquote>
+    <div class="others">
+      <p>“I’d rather walk. Waiting for the bus takes longer.”</p>
+      <p>“If I had no car, I don’t know how I’d take the children to school.”</p>
+      <p>“Transport in my neighbourhood isn’t adapted to older people.”</p>
+    </div>
+    <p class="src">Notes from my interviews in Torre Baró, 2024, translated from Spanish. See them all in the <a href="#empathy-map">empathy map</a>. Photo: <a href="#credits">pere prlpz</a>.</p>
+  </div>
+</section>
+
+<section class="light changed">
+  <div class="wrap">
+    <h2>What the interviews changed</h2>
+    <table class="shift">
+      <thead><tr><th scope="col">What I assumed</th><th scope="col">What residents told me</th></tr></thead>
+      <tbody>
+        <tr><td data-l="I assumed">People want to travel without planning hours ahead.</td><td data-l="Residents said">Yes, and it is frustrating to see a bus go past that you can’t board.</td></tr>
+        <tr><td data-l="I assumed">The neighbourhood is badly connected.</td><td data-l="Residents said">There is a bus inside the neighbourhood, but it takes too long to rely on.</td></tr>
+        <tr><td data-l="I assumed">Low demand is the main obstacle.</td><td data-l="Residents said">People do travel. They drive or walk because the bus takes longer.</td></tr>
+        <tr><td data-l="I assumed">I had not considered who finds booking hard.</td><td data-l="Residents said">For older people, booking is a barrier in itself.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sim" id="idea" aria-label="The idea">
+  <div class="stage" id="map">
+    <svg id="svg" viewBox="0 0 1160 990" role="img" aria-label="Illustration on a night map of Torre Baró: a bus leaves the metro with two drop-offs planned, and its route changes to pick up someone at Casal de Barri."></svg>
+    <p class="osm">Illustration only. Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+  </div>
+  <div class="story" id="story">
+    <div class="beat">
+      <h2>Imagine a bus that has just left the metro</h2>
+      <p>Two people are on board. Their stops are booked, and the route is planned around them.</p>
+    </div>
+    <div class="beat">
+      <h3>You are further up the hill, and you have not booked</h3>
+      <p>A resident described this moment to me: the bus was coming up towards the house, but without a booking there was no getting on.</p>
+    </div>
+    <div class="beat">
+      <h3>The software would look for a gap</h3>
+      <p>It would compare every point of the trip where you could fit in, and the delay that each one would cause to the others.</p>
+      <ol class="gaps" id="gaps">
+        <li>Before the first drop-off</li>
+        <li>Between the two</li>
+        <li>After both</li>
+      </ol>
+    </div>
+    <div class="beat">
+      <h3>The route would change, and the bus would stop for you</h3>
+      <p>The driver and everyone waiting would see the new plan. People already on board would be protected by a limit on the extra time.</p>
+      <p>How much waiting would this save? Nobody knows yet. It is the first thing to test.</p>
+    </div>
+  </div>
+</section>
+
+<section class="adds">
+  <div class="wrap">
+    <div class="pair head">
+      <h2>What the idea would add</h2>
+      <p>The current service already lets you ask to travel straight away. The proposal goes one step further: the route itself would bend while the bus is on the road.</p>
+    </div>
+    <table class="shift dark">
+      <thead><tr><th scope="col">The <span class="nb">on-demand</span> bus in the north of Torre Baró</th><th scope="col">What Ask4Bus proposes</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Today">You need a booking to board.</td><td data-l="Proposal">If the bus is coming your way and has room, you could get on.</td></tr>
+        <tr><td data-l="Today">A planned trip needs at least 45 minutes’ notice.</td><td data-l="Proposal">You could ask when you are ready to leave.</td></tr>
+        <tr><td data-l="Today">You can ask to travel now, but the wait depends on earlier bookings and on where the bus is.</td><td data-l="Proposal">Each new request could change the route, with a limit on how much it delays others.</td></tr>
+        <tr><td data-l="Today">You book by app or by phone.</td><td data-l="Proposal">Both would stay, and the app would be simple enough for older people.</td></tr>
+      </tbody>
+    </table>
+    <p class="src">Current rules: <a href="https://www.tmb.cat/es/barcelona/bus-a-demanda/-/bus-a-demanda/199">TMB, Torre Baró Nord</a>, consulted in December 2026.</p>
+  </div>
+</section>
+
+<section class="tests" id="tests">
+  <div class="wrap">
+    <div class="pair head">
+      <h2>Three numbers would decide if it works</h2>
+      <p>The business model rests on assumptions. These three matter most and have the least evidence, so each one has a test and a number that would settle it. The tests are designed. None of them has been run.</p>
+    </div>
+    <ol class="bets">
+      <li>
+        <h3><b>50%</b> shorter waits, at least</h3>
+        <div><p>I believe that changing routes in real time would reduce waiting. To check it, I would time waits at every stop, at different times of day, before and after.</p>
+        <p class="note">This is the riskiest assumption. Breakdowns, app errors and lost signal also cause delays, and no route could fix those.</p></div>
+      </li>
+      <li>
+        <h3><b>70%</b> of people, or more, prefer it</h3>
+        <div><p>I believe that geolocation and AI would be enough to meet the neighbourhood’s needs. To check it, I would interview 15 to 20 people from the community.</p></div>
+      </li>
+      <li>
+        <h3><b>3–5</b> years to earn back the investment</h3>
+        <div><p>I believe that licences and maintenance would recover the cost of development. To check it, I would track profit and loss every quarter in the first years.</p></div>
+      </li>
+    </ol>
+    <p class="more"><a href="#test-cards">Read the test cards</a> or see <a href="#business-model">where these assumptions come from</a>.</p>
+  </div>
+</section>
+
+<section class="light work" id="work">
+  <div class="wrap pair head">
+    <h2>Eight documents, from a problem to a test</h2>
+    <p>The project work from 2024, revised, translated into English and redesigned in 2026. Open any document to turn its pages or download the PDF.</p>
+  </div>
+  <ul class="shelf" id="shelf" aria-label="Project documents"></ul>
+  <div class="wrap under">
+    <div class="arrows">
+      <button type="button" id="s-prev" aria-label="Show earlier documents"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <button type="button" id="s-next" aria-label="Show more documents"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+    <div class="index" id="index"></div>
+  </div>
+  <noscript>
+    <ul class="wrap">
+      <li><a href="documents/1_Problem_Statement.pdf">Problem statement</a></li>
+      <li><a href="documents/2_Three_Horizons.pdf">Three horizons</a></li>
+      <li><a href="documents/3_Empathy_Map.pdf">Empathy map and interviews</a></li>
+      <li><a href="documents/4_Mission_Vision_Values.pdf">Mission, vision and values</a></li>
+      <li><a href="documents/5_PESTEL.pdf">PESTEL analysis</a></li>
+      <li><a href="documents/6_Brainstorming_Matrix.pdf">Brainstorming and 2×2 matrix</a></li>
+      <li><a href="documents/7_Business_Model_Canvas.pdf">Business model canvas</a></li>
+      <li><a href="documents/8_Test_Cards.pdf">Test cards</a></li>
+    </ul>
+  </noscript>
+</section>
+
+<section class="next" id="next">
+  <div class="wrap">
+    <h2>Where it could go</h2>
+    <ol class="hor">
+      <li><h3>First, dependable</h3><p>A simple, accessible app for the <span class="nb">on-demand</span> bus, so that booking and pick-up would work every time.</p></li>
+      <li><h3>Then, flexible</h3><p>Routes that change live, so that nobody would have to plan a trip hours in advance.</p></li>
+      <li><h3>Later, wider</h3><p>The same approach for night buses and for rural areas where few people travel.</p></li>
+    </ol>
+    <div class="pair lims">
+      <div><h3>A flexible route would not be enough</h3>
+      <p>What happened in the south of Torre Baró in 2025 is also a warning for this idea. The design would have to respect these limits.</p></div>
+      <dl class="limits">
+        <div><dt>Signal</dt><dd>Residents report <a href="https://beteve.cat/mobilitat/torre-baro-sud-recupera-bus-180/">poor mobile coverage</a> in parts of the neighbourhood. An app can fail just when it is needed.</dd></div>
+        <div><dt>Reliability</dt><dd>Breakdowns, lost bookings and app errors made people stop trusting the service.</dd></div>
+        <div><dt>People without the app</dt><dd>In 2019, <a href="https://noticies.tmb.cat/innovacio/bus-demanda-de-torre-baro-es-consolida-frega-150-usuaris-dies-feiners">one booking in four</a> was made by phone. An app alone would leave them out.</dd></div>
+        <div><dt>Older people</dt><dd>Residents told me that booking is hard for them. It has to work for them first.</dd></div>
+        <div><dt>Existing tools</dt><dd>The service would need to connect with the systems people already use, such as TMB App.</dd></div>
+        <div><dt>Public purchasing</dt><dd>A city service is bought through a public tender, with its own rules and timing.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="scene hill" id="about">
+  <picture>
+    <source media="(max-width: 800px)" srcset="images/hill-s.webp" width="860" height="1075">
+    <img src="images/hill.webp" width="1920" height="1076" loading="lazy" alt="View from the top of Torre Baró towards Ciutat Meridiana and the Turó de Montcada hill, with pine trees and dry grass in front.">
+  </picture>
+  <div class="over">
+    <h2>A student idea about a real problem</h2>
+    <div>
+      <p>I’m César Aparicio Crespo. Ask4Bus began in 2024 in Business and Project Management, a course in the Smart and Sustainable City Management degree at the Universitat Autònoma de Barcelona.</p>
+      <p>I’m now developing it further in my master’s in urban mobility. It is an idea on paper: nothing has been built or tried on the street. It has no connection with TMB or Barcelona City Council.</p>
+    </div>
+  </div>
+  <p class="credit">Photo: <a href="#credits">pere prlpz</a></p>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap pair">
+    <div>
+      <h2>Do you use an <span class="nb">on-demand</span> bus, or run one?</h2>
+      <p>I’d like to hear how it works for you: what you wait, how you book, and what makes you take the car instead.</p>
+      <p>You can also <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=KUxRa5EjMUi3dITzXEW_ATFY8uBVmCRErmhnN8gcrQRUREJMN1ZPVDdLUUU4VkozNUNZOVhEVFZJNS4u">answer the project questionnaire</a>.</p>
+    </div>
+    <form id="write" action="https://formspree.io/f/mknkkrkj" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-e">
+      <p class="err" id="name-e"></p>
+      <label for="email">Email</label>
+      <input id="email" name="_replyto" type="email" autocomplete="email" spellcheck="false" required aria-describedby="email-e">
+      <p class="err" id="email-e"></p>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required aria-describedby="message-e"></textarea>
+      <p class="err" id="message-e"></p>
+      <button class="btn" type="submit">Send message</button>
+      <p id="sent" role="status"></p>
+      <p class="src">All fields are required. Your message reaches me by email through Formspree.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<dialog id="reader" aria-labelledby="r-t">
+  <div class="r-bar">
+    <p id="r-n"></p>
+    <button type="button" id="r-close">Close</button>
+  </div>
+  <div class="r-body" id="r-body">
+    <div class="r-view">
+      <div class="r-page" id="r-page" tabindex="0" role="group" aria-label="Page image"><img id="r-img" alt=""></div>
+      <div class="r-tools">
+        <button type="button" id="r-prev">Previous page</button>
+        <button type="button" id="r-next">Next page</button>
+        <button type="button" id="r-zoom" aria-pressed="false">Zoom in</button>
+      </div>
+      <div class="r-thumbs" id="r-thumbs"></div>
+    </div>
+    <article class="r-text" id="r-text"></article>
+  </div>
+</dialog>
+
+<footer id="credits">
+  <div class="wrap">
+    <p class="f-brand" translate="no">Ask4Bus</p>
+    <div>
+      <h2>Photographs</h2>
+      <p><a href="https://commons.wikimedia.org/wiki/File:Barcelona_Torre_del_Bar%C3%B3.jpg">Barcelona: Torre del Baró</a> by joan ggk, 2008, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
+      <p><a href="https://commons.wikimedia.org/wiki/File:Vista_de_Torre_Bar%C3%B3_-_Torre_Bar%C3%B3_i_Ciutat_Meridiana_-_P1310105.jpg">Torre Baró i Ciutat Meridiana</a> and <a href="https://commons.wikimedia.org/wiki/File:Vista_de_Torre_Bar%C3%B3_-_Tur%C3%B3_de_Montcada_-_20210801_192050.jpg">Turó de Montcada</a> by pere prlpz, 2021, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. The edited versions carry the same licence.</p>
+      <p>I cropped these three daytime photos and changed their colours to look like dusk.</p>
+    </div>
+    <div>
+      <h2>Data</h2>
+      <p>Ajuntament de Barcelona: <a href="https://ajuntament.barcelona.cat/noubarris/sites/default/files/documentacio/pla_mobilitat_nou_barris_0.pdf">Nou Barris Mobility Plan, 2019</a>, <a href="https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/117243/1/barri54.pdf">neighbourhood sheet, 2018</a>, <a href="https://portaldades.ajuntament.barcelona.cat/ca/estad%C3%ADstiques/issbupxmdy">income, 2023</a>, <a href="https://portaldades.ajuntament.barcelona.cat/en/statistics/wexgu8j0wh">age, 2026</a>. TMB: <a href="https://noticies.tmb.cat/innovacio/bus-demanda-de-torre-baro-es-consolida-frega-150-usuaris-dies-feiners">first results, 2019</a>, <a href="https://www.tmb.cat/es/barcelona/bus-a-demanda/-/bus-a-demanda/199">current rules</a>. News from public broadcasters: <a href="https://www.3cat.cat/3catinfo/torre-baro-encara-amb-problemes-de-transport-public-47-anys-despres-del-segrest-del-47/noticia/3352550/">3CatInfo, May 2025</a>, <a href="https://beteve.cat/mobilitat/torre-baro-sud-recupera-bus-180/">betevé, July 2025</a>.</p>
+      <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p>
+      <p>© César Aparicio Crespo</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/map-data.js"></script>
+<script src="js/illustration.js"></script>
+<script src="js/work.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
